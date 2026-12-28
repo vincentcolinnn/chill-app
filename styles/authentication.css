@@ -1,1 +1,25 @@
 @import url('../styles/global.css');
+
+body {
+    background-image:url('../images/bg-auth.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    min-width: 306px;
+    max-width: 529px;
+    background-color: #181A1CD6;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    color: white;
+}
