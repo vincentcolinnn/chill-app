@@ -15,11 +15,40 @@ main {
     min-width: 306px;
     max-width: 529px;
     background-color: #181A1CD6;
-    border-radius: 10px;
+    border-radius: 8px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     padding: 24px;
     color: white;
+    margin: 0 20px;
+}
+
+.logo {
+    min-width: 94px;
+    max-width: 163px;
+    min-height: 24px;
+    max-height: 44px;
+}
+
+.welcome-line {
+    text-align: center;
+    margin: 24px 0;
+    min-width: 111px;
+    max-width: 174px;
+    min-height: 65px;
+}
+
+.welcome-line h2 {
+    min-height: 25px;
+    max-height: 35px;
+    margin: 8px 0;
+}
+
+.welcome-line p {
+    min-width: 111px;
+    max-width: 174px;
+    min-height: 14px;
+    max-height: 22px;
 }
